@@ -1,0 +1,2652 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آکادمی نخبگان ستاری | کاپیسا افغانستان</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/vazir@5.0.1/index.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <style>
+          :root {
+            --primary-dark: #0a1930;
+            --primary-light: #1e3a5f;
+            --gold: #d4af37;
+            --gold-light: #f1e5b9;
+            --gold-gradient: linear-gradient(135deg, #d4af37, #f9e79f, #d4af37);
+            --afghan-blue: #007a3d;
+            --afghan-black: #000000;
+            --afghan-red: #d32011;
+            --green-gradient: linear-gradient(135deg, #007a3d, #00a055, #007a3d);
+            --silver: #c0c0c0;
+            --white: #ffffff;
+            --off-white: #f5f7fa;
+            --glass: rgba(255, 255, 255, 0.1);
+            --glass-dark: rgba(10, 25, 48, 0.85);
+            --gradient: linear-gradient(135deg, var(--primary-dark), var(--primary-light));
+            --gradient-gold: linear-gradient(135deg, var(--gold), #f9e79f);
+            --gradient-afghan: linear-gradient(135deg, var(--afghan-black), var(--afghan-red), var(--afghan-blue));
+            --danger: #e74c3c;
+            --success: #2ecc71;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Vazir', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: var(--primary-dark);
+            color: var(--white);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+        
+        .luxury-border {
+            border: 2px solid transparent;
+            border-image: var(--gold-gradient);
+            border-image-slice: 1;
+        }
+        
+        .glass-effect {
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        
+        .glass-dark-effect {
+            background: var(--glass-dark);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+        }
+        
+        .gold-effect {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(249, 231, 159, 0.1));
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+        
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            transition: 0.6s;
+            background: rgba(10, 25, 48, 0.95);
+        }
+        
+        header.sticky {
+            padding: 15px 5%;
+            background: rgba(10, 25, 48, 0.95);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gold-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 15px;
+            font-size: 24px;
+            color: var(--primary-dark);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            background: linear-gradient(to right, var(--gold), var(--silver));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+        }
+        
+        .logo span {
+            font-size: 0.9rem;
+            color: var(--gold);
+            display: block;
+            margin-top: 5px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin: 0 10px;
+        }
+        
+        nav ul li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 18px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--gold);
+            background: var(--glass);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+        }
+        
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            position: relative;
+            overflow: hidden;
+            background: var(--primary-dark);
+        }
+        
+        .hero-content {
+            max-width: 650px;
+            z-index: 1;
+        }
+        
+        .hero-content h2 {
+            font-size: 3.2rem;
+            margin-bottom: 25px;
+            background: linear-gradient(to right, var(--gold), var(--silver));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+        
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 35px;
+            line-height: 1.9;
+            color: var(--gold-light);
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: var(--gold-gradient);
+            color: var(--primary-dark);
+            text-decoration: none;
+            border-radius: 35px;
+            font-weight: 600;
+            transition: 0.4s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn-whatsapp {
+            background: var(--green-gradient);
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .btn-whatsapp:hover {
+            background: linear-gradient(135deg, #00a055, #007a3d);
+        }
+        
+        .floating-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            right: 0;
+        }
+        
+        .floating-element {
+            position: absolute;
+            background: var(--glass);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 100px 0;
+            background: var(--primary-dark);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            background: linear-gradient(to right, var(--gold), var(--silver));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--gold-gradient);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            color: var(--silver);
+            max-width: 650px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .course-card {
+            background: var(--glass-dark-effect);
+            border-radius: 18px;
+            overflow: hidden;
+            transition: 0.4s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            height: 100%;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        
+        .course-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--gold-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 25px auto 20px;
+            font-size: 28px;
+            color: var(--primary-dark);
+        }
+        
+        .course-content {
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .course-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--gold);
+        }
+        
+        .course-content p {
+            margin-bottom: 20px;
+            color: var(--off-white);
+            line-height: 1.8;
+        }
+        
+        .course-duration {
+            display: inline-block;
+            padding: 6px 15px;
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--gold);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        
+        .feature-box {
+            text-align: center;
+            padding: 30px 25px;
+            background: var(--glass-effect);
+            border-radius: 18px;
+            transition: 0.4s;
+            height: 100%;
+        }
+        
+        .feature-box:hover {
+            transform: translateY(-8px);
+            background: var(--glass-dark);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 25px;
+            background: var(--gold-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            color: var(--primary-dark);
+        }
+        
+        .feature-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 18px;
+            color: var(--gold);
+        }
+        
+        .instructors-section {
+            background: rgba(0, 0, 0, 0.25);
+            padding: 90px 0;
+        }
+        
+        .instructors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .instructor-card {
+            background: var(--glass-dark-effect);
+            border-radius: 18px;
+            overflow: hidden;
+            text-align: center;
+            transition: 0.4s;
+            position: relative;
+            height: 100%;
+        }
+        
+        .instructor-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+        
+        .instructor-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid var(--gold);
+            margin: 30px auto 20px;
+            overflow: hidden;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 45px;
+            position: relative;
+        }
+        
+        .instructor-img::after {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: -5px;
+            right: -5px;
+            bottom: -5px;
+            border-radius: 50%;
+            border: 2px solid transparent;
+            border-image: var(--gold-gradient);
+            border-image-slice: 1;
+        }
+        
+        .instructor-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+            color: var(--gold);
+        }
+        
+        .instructor-info p {
+            color: var(--silver);
+            margin-bottom: 25px;
+            padding: 0 20px;
+        }
+        
+        .instructor-subject {
+            display: inline-block;
+            padding: 6px 18px;
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--gold);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+        }
+        
+        .top-students {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 90px 0;
+        }
+        
+        .students-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .student-card {
+            background: var(--glass-dark-effect);
+            border-radius: 18px;
+            overflow: hidden;
+            text-align: center;
+            transition: 0.4s;
+            position: relative;
+        }
+        
+        .student-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+        
+        .student-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 5px solid var(--gold);
+            margin: 30px auto 20px;
+            overflow: hidden;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 40px;
+        }
+        
+        .student-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            color: var(--gold);
+        }
+        
+        .student-info p {
+            color: var(--silver);
+            margin-bottom: 20px;
+        }
+        
+        .student-rank {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 40px;
+            height: 40px;
+            background: var(--gold-gradient);
+            color: var(--primary-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .registration-section {
+            padding: 90px 0;
+            text-align: center;
+        }
+        
+        .registration-box {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 50px;
+            background: var(--glass-dark-effect);
+            border-radius: 20px;
+            border: 2px solid transparent;
+            border-image: var(--gold-gradient);
+            border-image-slice: 1;
+        }
+        
+        .registration-box h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: var(--gold);
+        }
+        
+        .registration-box p {
+            margin-bottom: 30px;
+            color: var(--off-white);
+            line-height: 1.8;
+        }
+        
+        .dashboard-section {
+            background: rgba(0, 0, 0, 0.15);
+            padding: 90px 0;
+        }
+        
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .dashboard-card {
+            background: var(--glass-dark-effect);
+            border-radius: 18px;
+            padding: 30px;
+            text-align: center;
+            transition: 0.4s;
+        }
+        
+        .dashboard-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+        
+        .dashboard-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gold-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 32px;
+            color: var(--primary-dark);
+        }
+        
+        .dashboard-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--gold);
+        }
+        
+        .dashboard-card p {
+            color: var(--off-white);
+            margin-bottom: 20px;
+        }
+        
+        .wave-divider {
+            height: 120px;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+        
+        .wave-divider svg {
+            height: 100%;
+            width: 100%;
+        }
+        
+        .wave-divider path {
+            fill: var(--primary-dark);
+        }
+        
+        footer {
+            background: var(--primary-dark);
+            padding: 80px 0 35px;
+            color: var(--silver);
+            position: relative;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            position: relative;
+            padding-bottom: 12px;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--gold-gradient);
+            border-radius: 2px;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-column ul li a {
+            color: var(--silver);
+            text-decoration: none;
+            transition: 0.3s;
+            display: block;
+            padding: 5px 0;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--gold);
+            padding-right: 8px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 35px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .gold-accent {
+            position: absolute;
+            width: 100%;
+            height: 5px;
+            background: var(--gold-gradient);
+            top: 0;
+            left: 0;
+        }
+        
+        .location-badge {
+            display: inline-block;
+            padding: 8px 20px;
+            background: rgba(0, 122, 61, 0.2);
+            color: #00a055;
+            border-radius: 30px;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(0, 122, 61, 0.3);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-25px) rotate(5deg); }
+        }
+        
+        /* خطوط تزیینی */
+        .decoration-line {
+            height: 3px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+            margin: 25px 0;
+            width: 100%;
+        }
+        
+        .pattern-dots {
+            background-image: radial-gradient(var(--gold-light) 1px, transparent 2px);
+            background-size: 35px 35px;
+            opacity: 0.15;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+        
+        /* استایلهای بخش جدید - ظرفیت درس آنلاین */
+        .online-courses-section {
+            padding: 90px 0;
+            background: rgba(0, 0, 0, 0.2);
+        }
+        
+        .courses-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .course-card-online {
+            background: var(--glass-dark-effect);
+            border-radius: 18px;
+            overflow: hidden;
+            transition: 0.4s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            height: 100%;
+            position: relative;
+        }
+        
+        .course-card-online:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        
+        .course-header {
+            padding: 20px;
+            background: rgba(10, 25, 48, 0.7);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .course-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--gold);
+        }
+        
+        .course-capacity {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 15px;
+            padding: 10px 15px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+        }
+        
+        .capacity-text {
+            font-size: 0.9rem;
+            color: var(--silver);
+        }
+        
+        .capacity-value {
+            font-weight: bold;
+            color: var(--gold);
+            font-size: 1.1rem;
+        }
+        
+        .course-content-online {
+            padding: 25px;
+        }
+        
+        .course-description {
+            margin-bottom: 20px;
+            color: var(--off-white);
+            line-height: 1.8;
+        }
+        
+        .register-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: var(--gold-gradient);
+            color: var(--primary-dark);
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: 0.4s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .register-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .register-btn:disabled {
+            background: var(--silver);
+            cursor: not-allowed;
+        }
+        
+        .registered-students {
+            margin-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+        }
+        
+        .students-title {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--gold);
+        }
+        
+        .students-list {
+            max-height: 200px;
+            overflow-y: auto;
+        }
+        
+        .student-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .student-name {
+            color: var(--off-white);
+        }
+        
+        .student-email {
+            color: var(--silver);
+            font-size: 0.9rem;
+        }
+        
+        /* مودال ثبت نام */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal-content {
+            background: var(--glass-dark-effect);
+            width: 90%;
+            max-width: 500px;
+            border-radius: 18px;
+            padding: 30px;
+            border: 2px solid transparent;
+            border-image: var(--gold-gradient);
+            border-image-slice: 1;
+            position: relative;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            font-size: 1.5rem;
+            color: var(--gold);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        .close-modal:hover {
+            transform: rotate(90deg);
+        }
+        
+        .modal-title {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            color: var(--gold);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--silver);
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(0, 0, 0, 0.3);
+            color: var(--white);
+            transition: 0.3s;
+        }
+        
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+        }
+        
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: var(--gold-gradient);
+            color: var(--primary-dark);
+            border: none;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .online-class-link {
+            display: none;
+            margin-top: 25px;
+            text-align: center;
+            padding: 15px;
+            background: rgba(0, 122, 61, 0.2);
+            border-radius: 10px;
+            border: 1px solid rgba(0, 122, 61, 0.3);
+        }
+        
+        .online-class-link a {
+            color: #00a055;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .online-class-link a:hover {
+            text-decoration: underline;
+        }
+        
+        .success-message {
+            color: #00a055;
+            text-align: center;
+            margin-top: 15px;
+            display: none;
+        }
+        
+        /* استایلهای جدید برای بخش مدیریت */
+        .admin-login-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 1000;
+            background: var(--gold-gradient);
+            color: var(--primary-dark);
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            font-size: 20px;
+            transition: 0.3s;
+        }
+        
+        .admin-login-btn:hover {
+            transform: scale(1.1);
+        }
+        
+        .admin-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .admin-modal-content {
+            background: var(--glass-dark-effect);
+            width: 90%;
+            max-width: 400px;
+            border-radius: 18px;
+            padding: 30px;
+            border: 2px solid transparent;
+            border-image: var(--gold-gradient);
+            border-image-slice: 1;
+            position: relative;
+        }
+        
+        .admin-modal-title {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            color: var(--gold);
+        }
+        
+        .admin-dashboard {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--primary-dark);
+            z-index: 2000;
+            overflow-y: auto;
+        }
+        
+        .admin-header {
+            background: var(--primary-dark);
+            padding: 20px;
+            border-bottom: 2px solid var(--gold);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .admin-header h1 {
+            color: var(--gold);
+            font-size: 1.8rem;
+        }
+        
+        .admin-logout {
+            background: var(--danger);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        .admin-nav {
+            background: var(--primary-light);
+            padding: 15px;
+        }
+        
+        .admin-nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+        }
+        
+        .admin-nav li {
+            margin: 0 15px;
+        }
+        
+        .admin-nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        
+        .admin-nav a.active, .admin-nav a:hover {
+            background: var(--gold);
+            color: var(--primary-dark);
+        }
+        
+        .admin-content {
+            padding: 30px;
+        }
+        
+        .admin-section {
+            display: none;
+        }
+        
+        .admin-section.active {
+            display: block;
+        }
+        
+        .admin-card {
+            background: var(--glass-dark-effect);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .admin-card h3 {
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 10px;
+        }
+        
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        
+        .admin-table th, .admin-table td {
+            padding: 12px 15px;
+            text-align: right;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .admin-table th {
+            background: rgba(0, 0, 0, 0.3);
+            color: var(--gold);
+        }
+        
+        .admin-table tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        
+        .btn-edit {
+            background: var(--gold);
+            color: var(--primary-dark);
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            margin-left: 5px;
+        }
+        
+        .btn-delete {
+            background: var(--danger);
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        
+        .btn-add {
+            background: var(--success);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 15px;
+        }
+        
+        .admin-form {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        
+        .form-row {
+            display: flex;
+            margin-bottom: 15px;
+        }
+        
+        .form-group {
+            flex: 1;
+            margin-left: 15px;
+        }
+        
+        .form-group:first-child {
+            margin-left: 0;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--silver);
+        }
+        
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(0, 0, 0, 0.3);
+            color: var(--white);
+        }
+        
+        .form-actions {
+            text-align: left;
+            margin-top: 20px;
+        }
+        
+        .admin-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .stat-card {
+            background: var(--glass-dark-effect);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            border-left: 4px solid var(--gold);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--gold);
+            margin: 10px 0;
+        }
+        
+        .stat-label {
+            color: var(--silver);
+        }
+        
+        /* ریسپانسیو */
+        @media (max-width: 992px) {
+            .hero-content h2 {
+                font-size: 2.5rem;
+            }
+            
+            nav ul {
+                display: none;
+            }
+            
+            .admin-nav ul {
+                flex-direction: column;
+            }
+            
+            .admin-nav li {
+                margin: 5px 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content {
+                text-align: center;
+            }
+            
+            .hero-content h2 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .registration-box {
+                padding: 30px 20px;
+            }
+            
+            .courses-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .modal-content {
+                width: 95%;
+                padding: 20px;
+            }
+            
+            .form-row {
+                flex-direction: column;
+            }
+            
+            .form-group {
+                margin-left: 0;
+                margin-bottom: 15px;
+            }
+            
+            .admin-table {
+                font-size: 0.9rem;
+            }
+            
+            .admin-table th, .admin-table td {
+                padding: 8px 5px;
+            }
+        }
+    </style>
+    
+    <!-- دکمه ورود به بخش مدیریت -->
+    <button class="admin-login-btn" id="adminLoginBtn">
+        <i class="fas fa-user-shield"></i>
+    </button>
+
+    <!-- مودال ورود ادمین -->
+    <div class="admin-modal" id="adminLoginModal">
+        <div class="admin-modal-content">
+            <h3 class="admin-modal-title">ورود به بخش مدیریت</h3>
+            <form id="adminLoginForm">
+                <div class="form-group">
+                    <label for="adminEmail">ایمیل</label>
+                    <input type="email" id="adminEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="adminPassword">رمز عبور</label>
+                    <input type="password" id="adminPassword" required>
+                </div>
+                <button type="submit" class="submit-btn">ورود به سیستم</button>
+            </form>
+            <div id="adminLoginMessage" style="color: #e74c3c; text-align: center; margin-top: 15px;"></div>
+        </div>
+    </div>
+
+    <!-- داشبورد مدیریت -->
+    <div class="admin-dashboard" id="adminDashboard">
+        <div class="admin-header">
+            <h1>داشبورد مدیریت آکادمی نخبگان ستاری</h1>
+            <button class="admin-logout" id="adminLogout">خروج از سیستم</button>
+        </div>
+        
+        <div class="admin-nav">
+            <ul>
+                <li><a href="#dashboard" class="admin-nav-link active" data-section="dashboard">داشبورد</a></li>
+                <li><a href="#courses" class="admin-nav-link" data-section="courses">مدیریت دوره ها</a></li>
+                <li><a href="#students" class="admin-nav-link" data-section="students">مدیریت دانشجویان</a></li>
+                <li><a href="#admins" class="admin-nav-link" data-section="admins">مدیریت ادمینها</a></li>
+                <li><a href="#settings" class="admin-nav-link" data-section="settings">تنظیمات</a></li>
+            </ul>
+        </div>
+        
+        <div class="admin-content">
+            <!-- بخش داشبورد -->
+            <div class="admin-section active" id="dashboard-section">
+                <h2>داشبورد مدیریت</h2>
+                <div class="admin-stats">
+                    <div class="stat-card">
+                        <div class="stat-label">تعداد دوره ها</div>
+                        <div class="stat-number" id="totalCourses">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">تعداد دانشجویان</div>
+                        <div class="stat-number" id="totalStudents">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">دوره های فعال</div>
+                        <div class="stat-number" id="activeCourses">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">ثبت نام های امروز</div>
+                        <div class="stat-number" id="todayRegistrations">0</div>
+                    </div>
+                </div>
+                
+                <div class="admin-card">
+                    <h3>آخرین ثبت نام ها</h3>
+                    <div class="admin-table-container">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>نام دانشجو</th>
+                                    <th>دوره</th>
+                                    <th>تاریخ ثبت نام</th>
+                                    <th>وضعیت</th>
+                                </tr>
+                            </thead>
+                            <tbody id="recentRegistrations">
+                                <!-- دادهها از طریق جاوااسکریپت پر میشوند -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- بخش مدیریت دورهها -->
+            <div class="admin-section" id="courses-section">
+                <h2>مدیریت دوره ها</h2>
+                <button class="btn-add" id="addCourseBtn">افزودن دوره جدید</button>
+                
+                <div class="admin-card">
+                    <h3>لیست دوره ها</h3>
+                    <div class="admin-table-container">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>نام دوره</th>
+                                    <th>مدت زمان</th>
+                                    <th>ظرفیت</th>
+                                    <th>ثبت نام شده</th>
+                                    <th>وضعیت</th>
+                                    <th>عملیات</th>
+                                </tr>
+                            </thead>
+                            <tbody id="coursesList">
+                                <!-- دادهها از طریق جاوااسکریپت پر میشوند -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="admin-form" id="courseForm" style="display: none;">
+                    <h3 id="courseFormTitle">افزودن دوره جدید</h3>
+                    <form id="courseEditForm">
+                        <input type="hidden" id="editCourseId">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="courseName">نام دوره</label>
+                                <input type="text" id="courseName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="courseDuration">مدت زمان (ماه)</label>
+                                <input type="number" id="courseDuration" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="courseCapacity">ظرفیت</label>
+                                <input type="number" id="courseCapacity" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="courseStatus">وضعیت</label>
+                                <select id="courseStatus">
+                                    <option value="active">فعال</option>
+                                    <option value="inactive">غیرفعال</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="courseDescription">توضیحات</label>
+                            <textarea id="courseDescription" rows="3"></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-edit">ذخیره</button>
+                            <button type="button" class="btn-delete" id="cancelCourseEdit">لغو</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- بخش مدیریت دانشجویان -->
+            <div class="admin-section" id="students-section">
+                <h2>مدیریت دانشجویان</h2>
+                
+                <div class="admin-card">
+                    <h3>لیست دانشجویان</h3>
+                    <div class="admin-table-container">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>نام دانشجو</th>
+                                    <th>ایمیل</th>
+                                    <th>دوره های ثبت نام شده</th>
+                                    <th>تاریخ عضویت</th>
+                                    <th>عملیات</th>
+                                </tr>
+                            </thead>
+                            <tbody id="studentsList">
+                                <!-- دادهها از طریق جاوااسکریپت پر میشوند -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- بخش مدیریت ادمینها -->
+            <div class="admin-section" id="admins-section">
+                <h2>مدیریت ادمینها</h2>
+                <button class="btn-add" id="addAdminBtn">افزودن ادمین جدید</button>
+                
+                <div class="admin-card">
+                    <h3>لیست ادمینها</h3>
+                    <div class="admin-table-container">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>نام</th>
+                                    <th>ایمیل</th>
+                                    <th>سطح دسترسی</th>
+                                    <th>تاریخ ایجاد</th>
+                                    <th>عملیات</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminsList">
+                                <!-- دادهها از طریق جاوااسکریپت پر میشوند -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="admin-form" id="adminForm" style="display: none;">
+                    <h3 id="adminFormTitle">افزودن ادمین جدید</h3>
+                    <form id="adminEditForm">
+                        <input type="hidden" id="editAdminId">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="adminName">نام کامل</label>
+                                <input type="text" id="adminName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="adminEmail">ایمیل</label>
+                                <input type="email" id="adminEmail" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="adminPassword">رمز عبور</label>
+                                <input type="password" id="adminPassword" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="adminRole">سطح دسترسی</label>
+                                <select id="adminRole">
+                                    <option value="super">سوپر ادمین</option>
+                                    <option value="admin">ادمین</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-edit">ذخیره</button>
+                            <button type="button" class="btn-delete" id="cancelAdminEdit">لغو</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- بخش تنظیمات -->
+            <div class="admin-section" id="settings-section">
+                <h2>تنظیمات سیستم</h2>
+                
+                <div class="admin-card">
+                    <h3>تنظیمات عمومی</h3>
+                    <form id="generalSettings">
+                        <div class="form-group">
+                            <label for="siteTitle">عنوان سایت</label>
+                            <input type="text" id="siteTitle" value="آکادمی نخبگان ستاری">
+                        </div>
+                        <div class="form-group">
+                            <label for="siteDescription">توضیحات سایت</label>
+                            <textarea id="siteDescription" rows="3">مرکز تخصصی آموزشهای حرفهای در کاپیسا افغانستان</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">شماره تماس</label>
+                            <input type="text" id="contactPhone" value="0792371380">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">ایمیل تماس</label>
+                            <input type="email" id="contactEmail" value="info@setare-academy.af">
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-edit">ذخیره تنظیمات</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="admin-card">
+                    <h3>پشتیبانگیری و بازیابی</h3>
+                    <div class="form-actions">
+                        <button class="btn-edit" id="backupData">پشتیبانگیری از دادهها</button>
+                        <button class="btn-delete" id="restoreData">بازیابی دادهها</button>
+                    </div>
+                    <div class="form-group" style="margin-top: 15px;">
+                        <label for="backupFile">فایل پشتیبان</label>
+                        <input type="file" id="backupFile" accept=".json">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بقیه کدهای HTML اصلی -->
+    <header id="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div>
+                <h1>آکادمی نخبگان ستاری</h1>
+                <span>کاپیسا، افغانستان</span>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">خانه</a></li>
+                <li><a href="#courses">دوره ها</a></li>
+                <li><a href="#online-courses">ظرفیت آنلاین</a></li>
+                <li><a href="#instructors">اساتید</a></li>
+                <li><a href="#students">شاگردان ممتاز</a></li>
+                <li><a href="#registration">ثبت نام</a></li>
+                <li><a href="#dashboard">داشبورد</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="pattern-dots"></div>
+        <div class="hero-content">
+            <h2>پرورش استعدادهای درخشان در آکادمی نخبگان ستاری</h2>
+            <p>مرکز تخصصی آموزشهای حرفهای در کاپیسا افغانستان با بهرهگیری از اساتید مجرب و برجسته کشور</p>
+            <div class="location-badge">
+                <i class="fas fa-map-marker-alt"></i> کاپیسا، افغانستان
+            </div>
+            <div style="margin-top: 30px;">
+                <a href="#registration" class="btn">ثبت نام در دوره ها</a>
+                <a href="https://wa.me/93792371380" class="btn btn-whatsapp" style="margin-right: 15px;">
+                    <i class="fab fa-whatsapp"></i> ارتباط در واتساپ
+                </a>
+            </div>
+        </div>
+        
+        <div class="floating-elements">
+            <div class="floating-element" style="width: 60px; height: 60px; top: 20%; right: 20%;"></div>
+            <div class="floating-element" style="width: 80px; height: 80px; top: 50%; right: 60%;"></div>
+            <div class="floating-element" style="width: 40px; height: 40px; top: 70%; right: 30%;"></div>
+            <div class="floating-element" style="width: 70px; height: 70px; top: 30%; right: 70%;"></div>
+        </div>
+    </section>
+
+    <div class="wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="shape-fill"></path>
+            <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="shape-fill"></path>
+            <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" class="shape-fill"></path>
+        </svg>
+    </div>
+
+    <section id="courses">
+        <div class="container">
+            <div class="section-title">
+                <h2>دوره های تخصصی</h2>
+                <p>برترین دوره های آموزشی با استانداردهای بینالمللی و اساتید مجرب</p>
+            </div>
+            
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>خبرنگاری شش ماهه</h3>
+                        <p>دوره فشرده خبرنگاری حرفهای با تمرکز بر اصول روزنامهنگاری مدرن و گزارشنویسی</p>
+                        <span class="course-duration">۶ ماه</span>
+                        <a href="#registration" class="btn">ثبت نام</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>فن بیان</h3>
+                        <p>آموزش تکنیکهای حرفهای سخنوری، کنترل صدا و اعتماد به نفس در صحبت کردن</p>
+                        <span class="course-duration">۳ ماه</span>
+                        <a href="#registration" class="btn">ثبت نام</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>روانشناسی تاریک</h3>
+                        <p>آشنایی با جنبههای پیچیده روانشناسی و تاثیر آن بر روابط اجتماعی و فردی</p>
+                        <span class="course-duration">۴ ماه</span>
+                        <a href="#registration" class="btn">ثبت نام</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>ژورنالیسم حرفهای</h3>
+                        <p>آموزش اصول پیشرفته روزنامهنگاری، تحقیق و تولید محتوای حرفهای</p>
+                        <span class="course-duration">۵ ماه</span>
+                        <a href="#registration" class="btn">ثبت نام</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>صدا سازی</h3>
+                        <p>تمرینات تخصصی برای تقویت صدا، کنترل تنفس و بهبود کیفیت vocal</p>
+                        <span class="course-duration">۲ ماه</span>
+                        <a href="#registration" class="btn">ثبت نام</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-theater-masks"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>دکلمه</h3>
+                        <p>آموزش هنر دکلمه و بیان شعر و نثر با تکنیکهای حرفهای</p>
+                        <span class="course-duration">۳ ماه</span>
+                        <a href="#registration" class="btn">ثبت نام</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>ارتباطات</h3>
+                        <p>تقویت مهارتهای ارتباطی و فراگیری اصول مذاکره و تعامل موثر</p>
+                        <span class="course-duration">۳ ماه</span>
+                        <a href="#registration" class="btn">ثبت نام</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش جدید: ظرفیت درس آنلاین -->
+    <section id="online-courses" class="online-courses-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>ظرفیت درس آنلاین</h2>
+                <p>ثبت نام در دوره های آنلاین آکادمی و دسترسی به کلاسهای مجازی</p>
+            </div>
+            
+            <div class="courses-container">
+                <!-- درس اول -->
+                <div class="course-card-online">
+                    <div class="course-header">
+                        <h3 class="course-title">خبرنگاری حرفهای آنلاین</h3>
+                        <div class="course-capacity">
+                            <span class="capacity-text">ظرفیت باقیمانده:</span>
+                            <span class="capacity-value" id="capacity-1">20 نفر</span>
+                        </div>
+                    </div>
+                    <div class="course-content-online">
+                        <p class="course-description">دوره جامع خبرنگاری آنلاین با تمرکز بر اصول روزنامهنگاری مدرن، گزارشنویسی و مصاحبههای حرفهای</p>
+                        
+                        <button class="register-btn" onclick="openModal('خبرنگاری حرفهای آنلاین', 1)">
+                            ثبت نام در درس
+                        </button>
+                        
+                        <div class="online-class-link" id="class-link-1">
+                            <a href="#"><i class="fas fa-video"></i> ورود به کلاس آنلاین</a>
+                        </div>
+                        
+                        <div class="registered-students">
+                            <h4 class="students-title">شاگردان ثبت نام شده</h4>
+                            <div class="students-list" id="students-list-1">
+                                <!-- لیست دانشجویان از طریق جاوااسکریپت اضافه خواهد شد -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- درس دوم -->
+                <div class="course-card-online">
+                    <div class="course-header">
+                        <h3 class="course-title">فن بیان و گویندگی آنلاین</h3>
+                        <div class="course-capacity">
+                            <span class="capacity-text">ظرفیت باقیمانده:</span>
+                            <span class="capacity-value" id="capacity-2">15 نفر</span>
+                        </div>
+                    </div>
+                    <div class="course-content-online">
+                        <p class="course-description">آموزش تکنیکهای حرفهای سخنوری، کنترل صدا، اعتماد به نفس و هنر گویندگی در محیط آنلاین</p>
+                        
+                        <button class="register-btn" onclick="openModal('فن بیان و گویندگی آنلاین', 2)">
+                            ثبت نام در درس
+                        </button>
+                        
+                        <div class="online-class-link" id="class-link-2">
+                            <a href="#"><i class="fas fa-video"></i> ورود به کلاس آنلاین</a>
+                        </div>
+                        
+                        <div class="registered-students">
+                            <h4 class="students-title">شاگردان ثبت نام شده</h4>
+                            <div class="students-list" id="students-list-2">
+                                <!-- لیست دانشجویان از طریق جاوااسکریپت اضافه خواهد شد -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- درس سوم -->
+                <div class="course-card-online">
+                    <div class="course-header">
+                        <h3 class="course-title">روانشناسی ارتباطات آنلاین</h3>
+                        <div class="course-capacity">
+                            <span class="capacity-text">ظرفیت باقیمانده:</span>
+                            <span class="capacity-value" id="capacity-3">10 نفر</span>
+                        </div>
+                    </div>
+                    <div class="course-content-online">
+                        <p class="course-description">آشنایی با اصول روانشناسی ارتباطات و تاثیر آن بر روابط اجتماعی در فضای مجازی و آنلاین</p>
+                        
+                        <button class="register-btn" onclick="openModal('روانشناسی ارتباطات آنلاین', 3)">
+                            ثبت نام در درس
+                        </button>
+                        
+                        <div class="online-class-link" id="class-link-3">
+                            <a href="#"><i class="fas fa-video"></i> ورود به کلاس آنلاین</a>
+                        </div>
+                        
+                        <div class="registered-students">
+                            <h4 class="students-title">شاگردان ثبت نام شده</h4>
+                            <div class="students-list" id="students-list-3">
+                                <!-- لیست دانشجویان از طریق جاوااسکریپت اضافه خواهد شد -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- مودال ثبت نام -->
+    <div class="modal" id="registration-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h3 class="modal-title" id="modal-course-title">ثبت نام در دوره</h3>
+            
+            <form id="registration-form">
+                <input type="hidden" id="course-id" value="">
+                
+                <div class="form-group">
+                    <label for="student-name">نام و نام خانوادگی</label>
+                    <input type="text" id="student-name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="student-email">آدرس ایمیل</label>
+                    <input type="email" id="student-email" required>
+                </div>
+                
+                <button type="submit" class="submit-btn">تأیید و ثبت نام</button>
+            </form>
+            
+            <div class="success-message" id="success-message">
+                ثبت نام شما با موفقیت انجام شد!
+            </div>
+        </div>
+    </div>
+
+    <section id="instructors" class="instructors-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>اساتید مجرب</h2>
+                <p>با بهترین اساتید و متخصصان کشور در زمینههای مختلف آموزشی</p>
+            </div>
+            
+            <div class="instructors-grid">
+                <div class="instructor-card">
+                    <div class="instructor-img">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="instructor-info">
+                        <h3>احمد رضا ستاری</h3>
+                        <span class="instructor-subject">مدیریت و ارتباطات</span>
+                        <p>مدرس برجسته دوره های مدیریت رسانه و ارتباطات با بیش از ۱۵ سال سابقه تدریس</p>
+                    </div>
+                </div>
+                
+                <div class="instructor-card">
+                    <div class="instructor-img">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="instructor-info">
+                        <h3>ملیحه حیاتی</h3>
+                        <span class="instructor-subject">روانشناسی</span>
+                        <p>متخصص روانشناسی اجتماعی و مدرس دوره های پیشرفته روانشناسی کاربردی</p>
+                    </div>
+                </div>
+                
+                <div class="instructor-card">
+                    <div class="instructor-img">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="instructor-info">
+                        <h3>علی حضرت</h3>
+                        <span class="instructor-subject">ژورنالیسم</span>
+                        <p> روزنامهنگار برجسته و مدرس اصول خبرنگاری حرفهای با تجربه بینالمللی</p>
+                    </div>
+                </div>
+                
+                <div class="instructor-card">
+                    <div class="instructor-img">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="instructor-info">
+                        <h3>نيلوفر ابراهیمی</h3>
+                        <span class="instructor-subject">صدا و بیان</span>
+                        <p>متخصص فن بیان و گویندگی با سابقه همکاری با شبکههای ملی و بینالمللی</p>
+                    </div>
+                </div>
+                
+                <div class="instructor-card">
+                    <div class="instructor-img">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="instructor-info">
+                        <h3>ریحان هاشمی</h3>
+                        <span class="instructor-subject">دکلمه و هنرهای کلامی</span>
+                        <p> artiste نامدار عرصه دکلمه و نمایش با بیش از ۲۰ سال تجربه اجرا و تدریس</p>
+                    </div>
+                </div>
+                
+                <div class="instructor-card">
+                    <div class="instructor-img">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="instructor-info">
+                        <h3>گلثوم حیدری</h3>
+                        <span class="instructor-subject">ارتباطات اجتماعی</span>
+                        <p>مدرس و مشاور ارتباطات بینفردی و توسعه مهارتهای اجتماعی</p>
+                    </div>
+                </div>
+                
+                <div class="instructor-card">
+                    <div class="instructor-img">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="instructor-info">
+                        <h3>مریم میرزایی</h3>
+                        <span class="instructor-subject">رسانه و خبرنگاری</span>
+                        <p>سردبیر سابق روزنامه معتبر و مدرس اصول ویراستاری و تولید محتوا</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="students" class="top-students">
+        <div class="container">
+            <div class="section-title">
+                <h2>شاگردان ممتاز</h2>
+                <p>برترین دانشآموزان و دانشجویان آکادمی نخبگان ستاری</p>
+            </div>
+            
+            <div class="students-grid">
+                <div class="student-card">
+                    <div class="student-rank">1</div>
+                    <div class="student-img">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="student-info">
+                        <h3>سارا محمدی</h3>
+                        <p>رشته خبرنگاری</p>
+                        <p>معدل: ۱۹.۸</p>
+                    </div>
+                </div>
+                
+                <div class="student-card">
+                    <div class="student-rank">2</div>
+                    <div class="student-img">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="student-info">
+                        <h3>امیرحسین رضایی</h3>
+                        <p>رشته ارتباطات</p>
+                        <p>معدل: ۱۹.۶</p>
+                    </div>
+                </div>
+                
+                <div class="student-card">
+                    <div class="student-rank">3</div>
+                    <div class="student-img">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="student-info">
+                        <h3>فاطمه احمدی</h3>
+                        <p>رشته روانشناسی</p>
+                        <p>معدل: ۱۹.۵</p>
+                    </div>
+                </div>
+                
+                <div class="student-card">
+                    <div class="student-rank">4</div>
+                    <div class="student-img">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="student-info">
+                        <h3>محمد جوادی</h3>
+                        <p>رشته ژورنالیسم</p>
+                        <p>معدل: ۱۹.۴</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="registration" class="registration-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>ثبت نام در دوره ها</h2>
+                <p>برای ثبت نام در دوره های آموزشی آکادمی نخبگان ستاری اقدام کنید</p>
+            </div>
+            
+            <div class="registration-box">
+                <h2>ثبت نام از طریق واتساپ</h2>
+                <p>برای ثبت نام در دوره های آموزشی آکادمی نخبگان ستاری، از طریق واتساپ با ما در ارتباط باشید. کارشناسان ما آماده پاسخگویی به سوالات و راهنمایی شما هستند.</p>
+                <a href="https://wa.me/93792371380" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> ثبت نام از طریق واتساپ
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="dashboard" class="dashboard-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>داشبورد دانشجویی</h2>
+                <p>امکانات و خدمات ویژه برای دانشجویان آکادمی نخبگان ستاری</p>
+            </div>
+            
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>محتوای درسی</h3>
+                    <p>دسترسی به کلیه محتوای درسی، جزوات و منابع آموزشی</p>
+                    <a href="https://whatsapp.com/channel/0029VbBGXYdEquiMutgMHK0b" class="btn">ورود</a>
+                </div>
+                
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>تکالیف و پروژهها</h3>
+                    <p>ارسال تکالیف، پیگیری نمرات و دریافت بازخورد</p>
+                    <a href="https://whatsapp.com/channel/0029VbBGXYdEquiMutgMHK0b" class="btn">ورود</a>
+                </div>
+                
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>پیشرفت تحصیلی</h3>
+                    <p>مشاهده نمودار پیشرفت و کارنامه تحصیلی</p>
+                    <a href="https://whatsapp.com/channel/0029VbBGXYdEquiMutgMHK0b" class="btn">ورود</a>
+                </div>
+                
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>برنامه زمانی</h3>
+                    <p>مشاهده برنامه کلاسها و رویدادهای آموزشی</p>
+                    <a href="https://whatsapp.com/channel/0029VbBGXYdEquiMutgMHK0b" class="btn">ورود</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="gold-accent"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>درباره آکادمی</h3>
+                    <p>آکادمی نخبگان ستاری در کاپیسا افغانستان با هدف پرورش استعدادهای درخشان و تربیت متخصصان حرفهای در زمینههای رسانه, ارتباطات و هنرهای کلامی تأسیس شده است.</p>
+                    <div class="location-badge">
+                        <i class="fas fa-map-marker-alt"></i> کاپیسا, افغانستان
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>لینکهای سریع</h3>
+                    <ul>
+                        <li><a href="#">خانه</a></li>
+                        <li><a href="#courses">دوره ها</a></li>
+                        <li><a href="#online-courses">ظرفیت آنلاین</a></li>
+                        <li><a href="#instructors">اساتید</a></li>
+                        <li><a href="#students">شاگردان ممتاز</a></li>
+                        <li><a href="#registration">ثبت نام</a></li>
+                        <li><a href="#dashboard">داشبورد</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>تماس با ما</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> کاپیسا, افغانستان</li>
+                        <li><i class="fas fa-phone"></i> 0792371380 </li>
+                        <li><i class="fab fa-whatsapp"></i> 0792371380 </li>
+                        <li><i class="fas fa-envelope"></i> info@setare-academy.af</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>کلیه حقوق مادی و معنوی این وبسایت متعلق به آکادمی نخبگان ستاری میباشد. © 1404 - کاپیسا, افغانستان</p>
+            </div>
+        </div>
+    </footer>pt>
+    <script>
+         // دادههای نمونه برای درسها
+        const courses = {
+            1: {
+                name: "خبرنگاری حرفهای آنلاین",
+                capacity: 20,
+                students: []
+            },
+            2: {
+                name: "فن بیان و گویندگی آنلاین",
+                capacity: 15,
+                students: []
+            },
+            3: {
+                name: "روانشناسی ارتباطات آنلاین",
+                capacity: 10,
+                students: []
+            }
+        };
+
+        // دادههای مدیریتی
+        let adminData = {
+            admins: [
+                { id: 1, name: "ادمین اصلی", email: "csilent030@gmail.com", password: "admin123", role: "super", created: new Date().toLocaleDateString('fa-IR') }
+            ],
+            students: [],
+            siteSettings: {
+                title: "آکادمی نخبگان ستاری",
+                description: "مرکز تخصصی آموزشهای حرفهای در کاپیسا افغانستان",
+                phone: "0792371380",
+                email: "info@setare-academy.af"
+            }
+        };
+
+        // بارگذاری دادهها از localStorage
+        function loadAdminData() {
+            const savedData = localStorage.getItem('adminData');
+            if (savedData) {
+                adminData = JSON.parse(savedData);
+            }
+        }
+
+        // ذخیره دادهها در localStorage
+        function saveAdminData() {
+            localStorage.setItem('adminData', JSON.stringify(adminData));
+        }
+
+        // بررسی لاگین ادمین
+        function checkAdminLogin() {
+            const loggedInAdmin = localStorage.getItem('loggedInAdmin');
+            if (loggedInAdmin) {
+                showAdminDashboard();
+            }
+        }
+
+        // نمایش داشبورد مدیریت
+        function showAdminDashboard() {
+            document.getElementById('adminDashboard').style.display = 'block';
+            updateAdminStats();
+            loadCoursesTable();
+            loadStudentsTable();
+            loadAdminsTable();
+        }
+
+        // بهروزرسانی آمار داشبورد
+        function updateAdminStats() {
+            // محاسبه آمار
+            const totalCourses = Object.keys(courses).length;
+            const totalStudents = adminData.students.length;
+            const activeCourses = Object.values(courses).filter(course => course.status !== 'inactive').length;
+            const today = new Date().toLocaleDateString('fa-IR');
+            const todayRegistrations = adminData.students.filter(student => student.registrationDate === today).length;
+            
+            // بهروزرسانی مقادیر
+            document.getElementById('totalCourses').textContent = totalCourses;
+            document.getElementById('totalStudents').textContent = totalStudents;
+            document.getElementById('activeCourses').textContent = activeCourses;
+            document.getElementById('todayRegistrations').textContent = todayRegistrations;
+            
+            // بهروزرسانی آخرین ثبتنامها
+            const recentRegistrations = adminData.students.slice(-5).reverse();
+            const tbody = document.getElementById('recentRegistrations');
+            tbody.innerHTML = '';
+            
+            recentRegistrations.forEach(student => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${student.name}</td>
+                    <td>${student.course}</td>
+                    <td>${student.registrationDate}</td>
+                    <td><span style="color: var(--success);">فعال</span></td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // بارگذاری جدول دورهها
+        function loadCoursesTable() {
+            const tbody = document.getElementById('coursesList');
+            tbody.innerHTML = '';
+            
+            Object.keys(courses).forEach(courseId => {
+                const course = courses[courseId];
+                const registeredCount = course.students ? course.students.length : 0;
+                
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${course.name}</td>
+                    <td>${course.duration || 'تعریف نشده'} ماه</td>
+                    <td>${course.capacity} نفر</td>
+                    <td>${registeredCount} نفر</td>
+                    <td>${course.status === 'inactive' ? '<span style="color: var(--danger);">غیرفعال</span>' : '<span style="color: var(--success);">فعال</span>'}</td>
+                    <td>
+                        <button class="btn-edit" onclick="editCourse(${courseId})">ویرایش</button>
+                        <button class="btn-delete" onclick="deleteCourse(${courseId})">حذف</button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // بارگذاری جدول دانشجویان
+        function loadStudentsTable() {
+            const tbody = document.getElementById('studentsList');
+            tbody.innerHTML = '';
+            
+            adminData.students.forEach((student, index) => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${student.name}</td>
+                    <td>${student.email}</td>
+                    <td>${student.courses ? student.courses.join(', ') : 'بدون دوره'}</td>
+                    <td>${student.registrationDate}</td>
+                    <td>
+                        <button class="btn-edit" onclick="editStudent(${index})">ویرایش</button>
+                        <button class="btn-delete" onclick="deleteStudent(${index})">حذف</button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // بارگذاری جدول ادمینها
+        function loadAdminsTable() {
+            const tbody = document.getElementById('adminsList');
+            tbody.innerHTML = '';
+            
+            adminData.admins.forEach((admin, index) => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${admin.name}</td>
+                    <td>${admin.email}</td>
+                    <td>${admin.role === 'super' ? 'سوپر ادمین' : 'ادمین'}</td>
+                    <td>${admin.created}</td>
+                    <td>
+                        ${admin.role !== 'super' ? `
+                            <button class="btn-edit" onclick="editAdmin(${index})">ویرایش</button>
+                            <button class="btn-delete" onclick="deleteAdmin(${index})">حذف</button>
+                        ` : 'غیرقابل ویرایش'}
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // ویرایش دوره
+        function editCourse(courseId) {
+            const course = courses[courseId];
+            document.getElementById('editCourseId').value = courseId;
+            document.getElementById('courseName').value = course.name;
+            document.getElementById('courseDuration').value = course.duration || '';
+            document.getElementById('courseCapacity').value = course.capacity;
+            document.getElementById('courseStatus').value = course.status || 'active';
+            document.getElementById('courseDescription').value = course.description || '';
+            
+            document.getElementById('courseFormTitle').textContent = 'ویرایش دوره';
+            document.getElementById('courseForm').style.display = 'block';
+        }
+
+        // حذف دوره
+        function deleteCourse(courseId) {
+            if (confirm('آیا از حذف این دوره اطمینان دارید؟')) {
+                delete courses[courseId];
+                loadCoursesTable();
+                updateAdminStats();
+                saveAdminData();
+            }
+        }
+
+        // حذف دانشجو
+        function deleteStudent(index) {
+            if (confirm('آیا از حذف این دانشجو اطمینان دارید؟')) {
+                adminData.students.splice(index, 1);
+                loadStudentsTable();
+                updateAdminStats();
+                saveAdminData();
+            }
+        }
+
+        // حذف ادمین
+        function deleteAdmin(index) {
+            if (adminData.admins[index].role === 'super') {
+                alert('سوپر ادمین قابل حذف نیست!');
+                return;
+            }
+            
+            if (confirm('آیا از حذف این ادمین اطمینان دارید؟')) {
+                adminData.admins.splice(index, 1);
+                loadAdminsTable();
+                saveAdminData();
+            }
+        }
+
+        // رویدادهای پس از بارگذاری صفحه
+        document.addEventListener('DOMContentLoaded', function() {
+            loadAdminData();
+            checkAdminLogin();
+            
+            // اسکرول هدر
+            window.addEventListener('scroll', function() {
+                const header = document.getElementById('header');
+                if (window.scrollY > 100) {
+                    header.classList.add('sticky');
+                } else {
+                    header.classList.remove('sticky');
+                }
+            });
+            
+            // دکمه ورود به بخش مدیریت
+            document.getElementById('adminLoginBtn').addEventListener('click', function() {
+                document.getElementById('adminLoginModal').style.display = 'flex';
+            });
+            
+            // فرم ورود ادمین
+            document.getElementById('adminLoginForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = document.getElementById('adminEmail').value;
+                const password = document.getElementById('adminPassword').value;
+                
+                const admin = adminData.admins.find(a => a.email === email && a.password === password);
+                
+                if (admin) {
+                    localStorage.setItem('loggedInAdmin', JSON.stringify(admin));
+                    document.getElementById('adminLoginModal').style.display = 'none';
+                    showAdminDashboard();
+                } else {
+                    document.getElementById('adminLoginMessage').textContent = 'ایمیل یا رمز عبور اشتباه است!';
+                }
+            });
+            
+            // خروج از سیستم
+            document.getElementById('adminLogout').addEventListener('click', function() {
+                localStorage.removeItem('loggedInAdmin');
+                document.getElementById('adminDashboard').style.display = 'none';
+            });
+            
+            // منوی ناوبری داشبورد
+            document.querySelectorAll('.admin-nav-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const sectionId = this.getAttribute('data-section');
+                    
+                    // حذف کلاس active از همه لینکها
+                    document.querySelectorAll('.admin-nav-link').forEach(l => l.classList.remove('active'));
+                    // اضافه کردن کلاس active به لینک فعلی
+                    this.classList.add('active');
+                    
+                    // مخفی کردن همه بخشها
+                    document.querySelectorAll('.admin-section').forEach(s => s.classList.remove('active'));
+                    // نمایش بخش انتخاب شده
+                    document.getElementById(`${sectionId}-section`).classList.add('active');
+                });
+            });
+            
+            // فرم مدیریت دورهها
+            document.getElementById('addCourseBtn').addEventListener('click', function() {
+                document.getElementById('editCourseId').value = '';
+                document.getElementById('courseFormTitle').textContent = 'افزودن دوره جدید';
+                document.getElementById('courseEditForm').reset();
+                document.getElementById('courseForm').style.display = 'block';
+            });
+            
+            document.getElementById('cancelCourseEdit').addEventListener('click', function() {
+                document.getElementById('courseForm').style.display = 'none';
+            });
+            
+            document.getElementById('courseEditForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const courseId = document.getElementById('editCourseId').value;
+                const courseData = {
+                    name: document.getElementById('courseName').value,
+                    duration: document.getElementById('courseDuration').value,
+                    capacity: parseInt(document.getElementById('courseCapacity').value),
+                    status: document.getElementById('courseStatus').value,
+                    description: document.getElementById('courseDescription').value
+                };
+                
+                if (courseId) {
+                    // ویرایش دوره موجود
+                    courses[courseId] = { ...courses[courseId], ...courseData };
+                } else {
+                    // افزودن دوره جدید
+                    const newId = Math.max(...Object.keys(courses).map(Number)) + 1;
+                    courses[newId] = { ...courseData, students: [] };
+                }
+                
+                document.getElementById('courseForm').style.display = 'none';
+                loadCoursesTable();
+                updateAdminStats();
+                saveAdminData();
+            });
+            
+            // فرم مدیریت ادمینها
+            document.getElementById('addAdminBtn').addEventListener('click', function() {
+                document.getElementById('editAdminId').value = '';
+                document.getElementById('adminFormTitle').textContent = 'افزودن ادمین جدید';
+                document.getElementById('adminEditForm').reset();
+                document.getElementById('adminForm').style.display = 'block';
+            });
+            
+            document.getElementById('cancelAdminEdit').addEventListener('click', function() {
+                document.getElementById('adminForm').style.display = 'none';
+            });
+            
+            document.getElementById('adminEditForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const adminId = document.getElementById('editAdminId').value;
+                const adminDataForm = {
+                    name: document.getElementById('adminName').value,
+                    email: document.getElementById('adminEmail').value,
+                    password: document.getElementById('adminPassword').value,
+                    role: document.getElementById('adminRole').value,
+                    created: new Date().toLocaleDateString('fa-IR')
+                };
+                
+                if (adminId) {
+                    // ویرایش ادمین موجود
+                    adminData.admins[adminId] = adminDataForm;
+                } else {
+                    // افزودن ادمین جدید
+                    adminData.admins.push(adminDataForm);
+                }
+                
+                document.getElementById('adminForm').style.display = 'none';
+                loadAdminsTable();
+                saveAdminData();
+            });
+            
+            // فرم تنظیمات عمومی
+            document.getElementById('generalSettings').addEventListener('submit', function(e) {
+                e.preventDefault();
+                adminData.siteSettings = {
+                    title: document.getElementById('siteTitle').value,
+                    description: document.getElementById('siteDescription').value,
+                    phone: document.getElementById('contactPhone').value,
+                    email: document.getElementById('contactEmail').value
+                };
+                
+                saveAdminData();
+                alert('تنظیمات با موفقیت ذخیره شد!');
+            });
+            
+            // پشتیبانگیری از دادهها
+            document.getElementById('backupData').addEventListener('click', function() {
+                const dataStr = JSON.stringify({ courses, adminData });
+                const dataUri = 'data:application/json;charset=utf-8,'+ encodeURIComponent(dataStr);
+                
+                const exportFileDefaultName = `setare-academy-backup-${new Date().toISOString().split('T')[0]}.json`;
+                
+                const linkElement = document.createElement('a');
+                linkElement.setAttribute('href', dataUri);
+                linkElement.setAttribute('download', exportFileDefaultName);
+                linkElement.click();
+            });
+            
+            // بازیابی دادهها
+            document.getElementById('restoreData').addEventListener('click', function() {
+                const fileInput = document.getElementById('backupFile');
+                if (fileInput.files.length === 0) {
+                    alert('لطفاً یک فایل پشتیبان انتخاب کنید!');
+                    return;
+                }
+                
+                const file = fileInput.files[0];
+                const reader = new FileReader();
+                
+                reader.onload = function(e) {
+                    try {
+                        const backupData = JSON.parse(e.target.result);
+                        
+                        if (backupData.courses && backupData.adminData) {
+                            // بازنشانی دادهها
+                            Object.keys(courses).forEach(key => delete courses[key]);
+                            Object.assign(courses, backupData.courses);
+                            
+                            adminData = backupData.adminData;
+                            
+                            // بهروزرسانی رابط کاربری
+                            loadCoursesTable();
+                            loadStudentsTable();
+                            loadAdminsTable();
+                            updateAdminStats();
+                            saveAdminData();
+                            
+                            alert('دادهها با موفقیت بازیابی شدند!');
+                        } else {
+                            alert('فایل پشتیبان معتبر نیست!');
+                        }
+                    } catch (error) {
+                        alert('خطا در خواندن فایل پشتیبان!');
+                    }
+                };
+                
+                reader.readAsText(file);
+            });
+            
+            // مقداردهی اولیه ظرفیتها
+            for (const courseId in courses) {
+                document.getElementById(`capacity-${courseId}`).textContent = `${courses[courseId].capacity} نفر`;
+            }
+        });
+
+        // باز کردن مودال ثبت نام
+        function openModal(courseName, courseId) {
+            document.getElementById('modal-course-title').textContent = `ثبت نام در ${courseName}`;
+            document.getElementById('course-id').value = courseId;
+            document.getElementById('registration-modal').style.display = 'flex';
+            document.getElementById('success-message').style.display = 'none';
+            document.getElementById('registration-form').reset();
+        }
+        
+        // بستن مودال
+        function closeModal() {
+            document.getElementById('registration-modal').style.display = 'none';
+        }
+        
+        // ثبت نام در درس
+        document.getElementById('registration-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const courseId = document.getElementById('course-id').value;
+            const name = document.getElementById('student-name').value;
+            const email = document.getElementById('student-email').value;
+            
+            // بررسی ظرفیت
+            if (courses[courseId].students.length >= courses[courseId].capacity) {
+                alert('ظرفیت این درس تکمیل شده است.');
+                closeModal();
+                return;
+            }
+            
+            // افزودن دانشجو به لیست
+            courses[courseId].students.push({ name, email });
+            
+            // افزودن دانشجو به دادههای مدیریتی
+            const studentData = {
+                name,
+                email,
+                course: courses[courseId].name,
+                registrationDate: new Date().toLocaleDateString('fa-IR')
+            };
+            
+            // بررسی وجود دانشجو در لیست کلی
+            const existingStudent = adminData.students.find(s => s.email === email);
+            if (existingStudent) {
+                // اگر دانشجو وجود دارد، دوره را به لیست دورههایش اضافه کنید
+                if (!existingStudent.courses) existingStudent.courses = [];
+                if (!existingStudent.courses.includes(courses[courseId].name)) {
+                    existingStudent.courses.push(courses[courseId].name);
+                }
+            } else {
+                // اگر دانشجو جدید است، به لیست اضافه کنید
+                studentData.courses = [courses[courseId].name];
+                adminData.students.push(studentData);
+            }
+            
+            // ذخیره دادهها
+            saveAdminData();
+            
+            // بهروزرسانی ظرفیت
+            const remainingCapacity = courses[courseId].capacity - courses[courseId].students.length;
+            document.getElementById(`capacity-${courseId}`).textContent = `${remainingCapacity} نفر`;
+            
+            // بهروزرسانی لیست دانشجویان
+            updateStudentsList(courseId);
+            
+            // نمایش لینک کلاس آنلاین
+            document.getElementById(`class-link-${courseId}`).style.display = 'block';
+            
+            // نمایش پیام موفقیت
+            document.getElementById('success-message').style.display = 'block';
+            
+            // غیرفعال کردن دکمه اگر ظرفیت پر شده
+            if (remainingCapacity === 0) {
+                const buttons = document.querySelectorAll(`button[onclick="openModal('${courses[courseId].name}', ${courseId})"]`);
+                buttons.forEach(btn => {
+                    btn.disabled = true;
+                    btn.textContent = 'ظرفیت تکمیل شده';
+                });
+            }
+            
+            // پاک کردن فرم بعد از 2 ثانیه و بستن مودال
+            setTimeout(() => {
+                closeModal();
+            }, 2000);
+        });
+        
+        // بهروزرسانی لیست دانشجویان
+        function updateStudentsList(courseId) {
+            const studentsList = document.getElementById(`students-list-${courseId}`);
+            studentsList.innerHTML = '';
+            
+            courses[courseId].students.forEach(student => {
+                const studentItem = document.createElement('div');
+                studentItem.className = 'student-item';
+                studentItem.innerHTML = `
+                    <span class="student-name">${student.name}</span>
+                    <span class="student-email">${student.email}</span>
+                `;
+                studentsList.appendChild(studentItem);
+            });
+        }
+        
+        // بستن مودال با کلیک خارج از آن
+        window.addEventListener('click', function(e) {
+            const modal = document.getElementById('registration-modal');
+            if (e.target === modal) {
+                closeModal();
+            }
+            
+            const adminModal = document.getElementById('adminLoginModal');
+            if (e.target === adminModal) {
+                adminModal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
